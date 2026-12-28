@@ -20,8 +20,8 @@ public class Account {
     private Long id;
 
     @Column(name = "account_holder_name")
-    private String AccountHoldername;
-    private double balance;
+    private String AccountHolderName;
+    public String accountNumber;
     private String AccountType;
-
+    private double balance;
 }
